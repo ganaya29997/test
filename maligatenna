@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maligatenna | Gampaha's Highest Sanctuary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --forest: #1B3022;
+            --gold: #C5A059;
+            --parchment: #F5F5DC;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--parchment);
+            color: var(--forest);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(27, 48, 34, 0.98));
+        }
+
+        .img-card {
+            transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .img-card:hover {
+            transform: scale(1.02);
+        }
+
+        .feature-card {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(197, 160, 89, 0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+            background: white;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="relative h-screen w-full flex items-center justify-center text-center text-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://res.cloudinary.com/djwwqotyg/image/upload/v1777443719/hero_panoramic_kdtx7v.jpg"
+                alt="Maligatenna Panoramic View" class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="relative z-10 px-6 max-w-5xl">
+            <span class="uppercase tracking-[0.5em] text-xs mb-4 block text-[#C5A059] font-bold">Aranya
+                Senasanaya</span>
+            <h1 class="text-5xl md:text-8xl font-bold mb-4 tracking-tight">Maligatenna</h1>
+            <h2 class="text-xl md:text-3xl font-light mb-8 italic opacity-90">Purana Rajamaha Viharaya</h2>
+            <p class="max-w-2xl mx-auto text-sm md:text-base mb-10 opacity-80 leading-relaxed font-light">
+                Discover the highest peak in Gampaha. A 1st-century sanctuary where royal legends meet the silent
+                whispers of ancient forest monks.
+            </p>
+            <button onclick="document.getElementById('overview').scrollIntoView()"
+                class="bg-[#C5A059] hover:bg-[#b38f4d] text-white px-10 py-4 rounded-full font-bold uppercase text-xs tracking-widest transition-all shadow-2xl">Begin
+                the Journey</button>
+        </div>
+    </header>
+
+    <!-- Overview/Quick Info Section -->
+    <section id="overview" class="py-12 px-6 -mt-16 relative z-20">
+        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="bg-white p-8 rounded-3xl shadow-xl"><i data-lucide="map-pin"
+                    class="text-[#C5A059] mb-3 mx-auto"></i>
+                <p class="font-bold text-sm">Malwathuhiripitiya</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl"><i data-lucide="mountain"
+                    class="text-[#C5A059] mb-3 mx-auto"></i>
+                <p class="font-bold text-sm">173m Elevation</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl"><i data-lucide="compass"
+                    class="text-[#C5A059] mb-3 mx-auto"></i>
+                <p class="font-bold text-sm">1km Nature Path</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl"><i data-lucide="landmark"
+                    class="text-[#C5A059] mb-3 mx-auto"></i>
+                <p class="font-bold text-sm">Protected Site</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historical Background Section -->
+    <section class="py-24 px-6 max-w-5xl mx-auto">
+        <div
+            class="relative bg-white rounded-[3rem] p-10 md:p-16 shadow-xl border border-[#C5A059]/20 overflow-hidden group">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-[#1B3022] via-[#C5A059] to-[#1B3022]">
+            </div>
+            <div
+                class="absolute -bottom-24 -right-24 w-64 h-64 bg-[#F5F5DC] rounded-full mix-blend-multiply opacity-50 transition-transform duration-700 group-hover:scale-150">
+            </div>
+
+            <div class="relative z-10 flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/3 text-center md:text-left">
+                    <i data-lucide="scroll" class="text-[#C5A059] w-12 h-12 mb-6 mx-auto md:mx-0"></i>
+                    <h2 class="text-3xl md:text-4xl mb-2 text-[#1B3022] italic">Echoes of a King</h2>
+                    <p class="text-[#C5A059] uppercase tracking-widest text-xs font-bold">1st Century BC</p>
+                </div>
+                <div class="md:w-2/3 border-t md:border-t-0 md:border-l border-[#C5A059]/20 pt-8 md:pt-0 md:pl-10">
+                    <p class="text-base md:text-lg leading-relaxed opacity-80 text-[#1B3022] mb-6">
+                        According to ancient chronicles, Maligatenna served as a crucial stronghold and sanctuary for
+                        <strong class="font-bold text-[#C5A059]">King Walagamba</strong> during a period of invasions in
+                        the 1st Century BC. The king used this strategic high ground and its intricate cave systems to
+                        organize his armies before eventually reclaiming his throne.
+                    </p>
+                    <p class="text-base md:text-lg leading-relaxed opacity-80 text-[#1B3022]">
+                        The name <span class="italic font-medium text-[#C5A059]">"Maligatenna"</span> itself translates
+                        to "The Palace on the Plain," suggesting that these remote caves once housed royal majesty
+                        before being offered to the Buddhist Sangha as a tranquil forest hermitage.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural & Religious Importance Section -->
+    <section class="py-24 bg-[#1B3022] text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-5 pointer-events-none">
+            <svg viewBox="0 0 100 100" class="w-full h-full fill-current text-[#C5A059]" preserveAspectRatio="none">
+                <circle cx="80" cy="50" r="40" />
+                <circle cx="80" cy="50" r="30" />
+                <circle cx="80" cy="50" r="20" />
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl mb-4 italic">Cultural & Religious Importance</h2>
+                <p class="text-[#C5A059] uppercase tracking-widest text-xs font-bold">A Living Tradition of the Sangha
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:bg-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-14 h-14 bg-[#C5A059]/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors">
+                        <i data-lucide="book-open" class="text-[#C5A059] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-[#C5A059]">Forest Asceticism</h3>
+                    <p class="text-sm opacity-70 leading-relaxed">As an Aranya Senasanaya, it remains a dedicated center
+                        for meditating forest monks. The caves offer the perfect isolation required for deep spiritual
+                        practice and Vipassana meditation.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:bg-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-14 h-14 bg-[#C5A059]/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors">
+                        <i data-lucide="flame" class="text-[#C5A059] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-[#C5A059]">Sacred Relics</h3>
+                    <p class="text-sm opacity-70 leading-relaxed">The summit Stupa is believed to enshrine sacred
+                        relics, making it a powerful focal point of veneration for thousands of pilgrims who hike to the
+                        peak during Poya days.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="bg-white/5 border border-white/10 p-8 rounded-3xl hover:bg-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
+                    <div
+                        class="w-14 h-14 bg-[#C5A059]/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors">
+                        <i data-lucide="flower-2" class="text-[#C5A059] group-hover:text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-[#C5A059]">Living Heritage</h3>
+                    <p class="text-sm opacity-70 leading-relaxed">Unlike many ruined sites, Maligatenna is alive with
+                        continuous rituals. The ancient Bo tree and the 18-foot reclining Buddha are worshipped daily,
+                        preserving centuries of tradition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archaeological Marvels Section -->
+    <section class="py-24 px-6 max-w-6xl mx-auto space-y-32">
+        <div class="text-center">
+            <h2 class="text-4xl md:text-5xl mb-4">Archaeological Marvels</h2>
+            <p class="text-[#C5A059] uppercase tracking-widest text-xs font-bold">The Fingerprints of Ancient Kings</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h3 class="text-3xl mb-6 text-[#C5A059]">The Stone Door Frame</h3>
+                <p class="opacity-70 leading-loose">A finely decorated masterpiece believed to date back to the 8th
+                    Century AD. This granite frame showcases the intricate craftsmanship of the late Anuradhapura era,
+                    standing as a silent witness to centuries of royal patronage.</p>
+            </div>
+            <div class="order-1 md:order-2 img-card rounded-[2rem] overflow-hidden shadow-2xl">
+                <img src="https://lh3.googleusercontent.com/d/1S4AbT90gMmcZGbr_q4mIWoBXck6t3i8n"
+                    alt="Stone Door Frame Detail" class="w-full h-80 object-cover">
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="img-card rounded-[2rem] overflow-hidden shadow-2xl">
+                <img src="https://lh3.googleusercontent.com/d/1j7bx9Is_stJOHsDBy2Qeiy3E54GpLizQ" alt="Kandyan Murals"
+                    class="w-full h-80 object-cover">
+            </div>
+            <div>
+                <h3 class="text-3xl mb-6 text-[#C5A059]">Kandyan Murals</h3>
+                <p class="opacity-70 leading-loose">The cave walls are adorned with vibrant murals depicting Jataka
+                    stories. These paintings reflect the traditional Kandyan artistic style, preserved within the cool,
+                    sheltered environment of the rock monastery.</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h3 class="text-3xl mb-6 text-[#C5A059]">Reclining Buddha</h3>
+                <p class="opacity-70 leading-loose">An 18-foot statue resting in the heart of the cave monastery. It is
+                    a symbol of King Walagamba's enduring faith and a central point of worship for pilgrims and monks
+                    alike.</p>
+            </div>
+            <div class="order-1 md:order-2 img-card rounded-[2rem] overflow-hidden shadow-2xl">
+                <img src="https://lh3.googleusercontent.com/d/14JyuwHwjLDMEkoAYQQI7axDCMukcwwK5"
+                    alt="Reclining Buddha Statue" class="w-full h-80 object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- The Two Terraces Section -->
+    <section class="py-24 bg-[#1B3022] text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl text-center mb-16 italic">The Two Terraces</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white/5 rounded-[3rem] overflow-hidden border border-white/10 group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1hTlNKXJRpzyZAjTvFCoIcDnvSY4Q69lr"
+                            alt="Pahala Maluwa"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl text-[#C5A059] mb-4">Pahala Maluwa</h3>
+                        <p class="text-sm opacity-70 mb-6 leading-relaxed text-gray-300">The Lower Terrace houses the
+                            main Image House, the sacred Bo tree, and the ancient cave dwellings where monks have
+                            meditated for millennia.</p>
+                    </div>
+                </div>
+                <div class="bg-white/5 rounded-[3rem] overflow-hidden border border-white/10 group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1hD9uFB8-_84CE2XOGkAVnKbIE-PVQ64k"
+                            alt="Ihala Maluwa"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl text-[#C5A059] mb-4">Ihala Maluwa</h3>
+                        <p class="text-sm opacity-70 mb-6 leading-relaxed text-gray-300">The Upper Terrace or the
+                            Summit. Reach the peak to find the sky-high Stupa and the 360-degree panoramic view of the
+                            Gampaha District.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="pt-24 pb-12 max-w-7xl mx-auto overflow-hidden relative">
+        <h2 class="text-4xl text-center mb-12 italic text-[#1B3022]">Gallery</h2>
+        <div class="flex overflow-x-auto snap-x snap-mandatory gap-6 px-6 hide-scrollbar pb-8" id="gallery-container">
+            <div
+                class="snap-center shrink-0 w-[85vw] md:w-[600px] h-[400px] md:h-[600px] bg-gray-200 rounded-3xl overflow-hidden shadow-lg relative group">
+                <img src="https://lh3.googleusercontent.com/d/1pxcriV49GtYbf2fsJnKX7pjslQ6RQ0AR"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    alt="Temple View">
+                <div
+                    class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-8 text-white translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-2">Temple View</h4>
+                </div>
+            </div>
+            <div
+                class="snap-center shrink-0 w-[85vw] md:w-[600px] h-[400px] md:h-[600px] bg-gray-200 rounded-3xl overflow-hidden shadow-lg relative group">
+                <img src="https://lh3.googleusercontent.com/d/1j7bx9Is_stJOHsDBy2Qeiy3E54GpLizQ"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    alt="Caves">
+                <div
+                    class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-8 text-white translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-2">Ancient Caves</h4>
+                </div>
+            </div>
+            <div
+                class="snap-center shrink-0 w-[85vw] md:w-[600px] h-[400px] md:h-[600px] bg-gray-200 rounded-3xl overflow-hidden shadow-lg relative group">
+                <img src="https://lh3.googleusercontent.com/d/1hTlNKXJRpzyZAjTvFCoIcDnvSY4Q69lr"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    alt="Forest Trail">
+                <div
+                    class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-8 text-white translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-2">Forest Trail</h4>
+                </div>
+            </div>
+            <div
+                class="snap-center shrink-0 w-[85vw] md:w-[600px] h-[400px] md:h-[600px] bg-gray-200 rounded-3xl overflow-hidden shadow-lg relative group">
+                <img src="https://lh3.googleusercontent.com/d/14JyuwHwjLDMEkoAYQQI7axDCMukcwwK5"
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    alt="Statue">
+                <div
+                    class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-8 text-white translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                    <h4 class="text-2xl font-bold mb-2">Sacred Statue</h4>
+                </div>
+            </div>
+        </div>
+        <div class="flex justify-center gap-4 mt-6">
+            <button onclick="document.getElementById('gallery-container').scrollBy({left: -300, behavior: 'smooth'})"
+                class="w-12 h-12 rounded-full border-2 border-[#C5A059] flex items-center justify-center text-[#C5A059] hover:bg-[#C5A059] hover:text-white transition-all shadow-md hover:shadow-xl hover:-translate-y-1"
+                aria-label="Previous image">
+                <i data-lucide="chevron-left"></i>
+            </button>
+            <button onclick="document.getElementById('gallery-container').scrollBy({left: 300, behavior: 'smooth'})"
+                class="w-12 h-12 rounded-full border-2 border-[#C5A059] flex items-center justify-center text-[#C5A059] hover:bg-[#C5A059] hover:text-white transition-all shadow-md hover:shadow-xl hover:-translate-y-1"
+                aria-label="Next image">
+                <i data-lucide="chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Visitor Guidelines Section -->
+    <section class="pt-12 pb-24 px-6 max-w-6xl mx-auto">
+        <div
+            class="bg-white rounded-[3rem] p-12 md:p-16 shadow-2xl border border-[#C5A059]/20 relative overflow-hidden">
+            <div
+                class="absolute top-0 right-0 w-64 h-64 bg-[#F5F5DC] rounded-full mix-blend-multiply filter blur-3xl opacity-70 transform translate-x-1/2 -translate-y-1/2">
+            </div>
+
+            <div class="relative z-10 text-center mb-16">
+                <h2 class="text-4xl md:text-5xl mb-4 italic text-[#1B3022]">Visitor Guidelines</h2>
+                <p class="text-[#C5A059] uppercase tracking-widest text-xs font-bold">Respecting the Sacred Space</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 relative z-10">
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 mx-auto bg-[#F5F5DC] rounded-full flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors duration-300">
+                        <i data-lucide="shirt"
+                            class="text-[#C5A059] group-hover:text-white transition-colors duration-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-[#1B3022]">Modest Attire</h3>
+                    <p class="text-sm opacity-75 leading-relaxed">Please wear modest, white or light-colored clothing
+                        that covers shoulders and knees to respect the sacred nature of the site.</p>
+                </div>
+
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 mx-auto bg-[#F5F5DC] rounded-full flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors duration-300">
+                        <i data-lucide="volume-x"
+                            class="text-[#C5A059] group-hover:text-white transition-colors duration-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-[#1B3022]">Maintain Silence</h3>
+                    <p class="text-sm opacity-75 leading-relaxed">As an active Aranya Senasanaya (Forest Monastery),
+                        complete silence is expected to not disturb the meditating monks.</p>
+                </div>
+
+                <div class="text-center group">
+                    <div
+                        class="w-20 h-20 mx-auto bg-[#F5F5DC] rounded-full flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors duration-300">
+                        <i data-lucide="leaf"
+                            class="text-[#C5A059] group-hover:text-white transition-colors duration-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-[#1B3022]">Protect Nature</h3>
+                    <p class="text-sm opacity-75 leading-relaxed">Do not litter. Leave no trace of your visit to
+                        preserve the pristine natural environment and ancient ruins.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audio Narrator / Floating Action Button -->
+    <div class="fixed bottom-8 right-8 z-50">
+        <div
+            class="bg-white/90 backdrop-blur-xl p-4 rounded-full shadow-2xl border border-[#C5A059]/30 flex items-center gap-4 w-72">
+            <button id="voiceBtn"
+                class="bg-[#1B3022] text-white w-12 h-12 rounded-full flex items-center justify-center hover:bg-[#C5A059] transition-all">
+                <i data-lucide="play" id="btnIcon" class="w-5 h-5 fill-current"></i>
+            </button>
+            <div>
+                <p class="text-[9px] uppercase font-bold text-[#C5A059] mb-1 leading-none">Audio Narrator</p>
+                <p id="voiceStatus" class="text-[11px] font-bold text-[#1B3022]">Explore the Secrets</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="py-16 text-center border-t border-[#C5A059]/10">
+        <p class="text-[10px] uppercase tracking-[0.4em] opacity-40 mb-2 italic">A Protected Heritage of Sri Lanka</p>
+    </footer>
+
+    <!-- JavaScript Section -->
+    <script>
+        lucide.createIcons();
+        const textToSpeak = "Welcome to Maligatenna Purana Rajamaha Viharaya. Situated 173 meters above sea level, this is Gampaha's highest peak. Discover ancient caves dating back to the Anuradhapura period, once used as a royal refuge by King Walagamba. Experience the Pahala Maluwa with its 18-foot reclining Buddha and the Ihala Maluwa summit with 360-degree views. Please wear modest clothing and maintain silence during your visit to this sacred forest monastery.";
+        const voiceBtn = document.getElementById('voiceBtn');
+        const voiceStatus = document.getElementById('voiceStatus');
+        const btnIcon = document.getElementById('btnIcon');
+        let isSpeaking = false;
+        let speech = new SpeechSynthesisUtterance();
+        speech.text = textToSpeak;
+        speech.rate = 0.95;
+        voiceBtn.addEventListener('click', () => {
+            if (!isSpeaking) {
+                window.speechSynthesis.speak(speech);
+                isSpeaking = true;
+                voiceStatus.innerText = "Narrating Guide...";
+                btnIcon.setAttribute('data-lucide', 'pause');
+            } else {
+                window.speechSynthesis.cancel();
+                isSpeaking = false;
+                voiceStatus.innerText = "Guide Paused";
+                btnIcon.setAttribute('data-lucide', 'play');
+            }
+            lucide.createIcons();
+        });
+        speech.onend = () => {
+            isSpeaking = false;
+            voiceStatus.innerText = "Tap to Listen Again";
+            btnIcon.setAttribute('data-lucide', 'play');
+            lucide.createIcons();
+        };
+    </script>
+</body>
+
+</html>
